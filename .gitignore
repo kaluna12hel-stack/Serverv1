@@ -1,0 +1,9 @@
+logs/
+crash-reports/
+launcher_profiles.json
+libraries/
+cache/
+usercache.json
+*.log
+tmp/
+run.sh
